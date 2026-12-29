@@ -1,10 +1,16 @@
 # atlas-089-cdp-plugin
 
-Composers Desktop Project (CDP) embedded as VST3/CLAP/AU
+**Time lattice** · Stretch and rearrange live audio with warp markers.
+
+![Atlas 089 Time lattice CLAP editor with Scan, Split, Reverse and Scatter controls](docs/screenshot.png)
+
+[More in Glitch and rhythm](https://github.com/offlineartisan/gedk-atlas#glitch-and-rhythm) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [cdp-wasm-suite/cdp-plugin](https://github.com/cdp-wasm-suite/cdp-plugin) (Apache-2.0) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Composers Desktop Project (CDP) embedded as VST3/CLAP/AU
 
 ## Download (Linux & macOS CLAP)
 
